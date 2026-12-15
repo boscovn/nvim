@@ -29,6 +29,11 @@
       bashls.enable = true;
       lua_ls.enable = true;
       pyright.enable = true;
+      # `nu --lsp` from PATH: the same nushell version as the running shell.
+      nushell = {
+        enable = true;
+        package = null;
+      };
     };
   };
   # otter does nothing until activated per buffer: it extracts code blocks
